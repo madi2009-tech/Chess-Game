@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Loja e Shahut</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">Shah</div>
+      <nav class="actions">
+        <button id="restartBtn" class="btn">Rifillo</button>
+        <a class="btn secondary" href="index.html">Dalje</a>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <aside class="panel">
+        <h2 class="panel-title">Radha</h2>
+        <div id="turnIndicator" class="turn white">Lojtari 1 (i bardhë)</div>
+
+        <h3 class="panel-sub">Gurët e ngrënë nga i bardhi</h3>
+        <div id="capturedByWhite" class="captures"></div>
+
+        <h3 class="panel-sub">Gurët e ngrënë nga i ziu</h3>
+        <div id="capturedByBlack" class="captures"></div>
+      </aside>
+
+      <section class="board-wrap">
+        <div id="board" class="board" aria-label="Tabela e shahut" role="grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">Bërë nga Ahmad Fawaz</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
